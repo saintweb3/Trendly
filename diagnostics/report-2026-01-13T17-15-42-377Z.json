@@ -1,0 +1,49 @@
+{
+  "status": "WARN",
+  "timestamp": "2026-01-13T17:15:42.377Z",
+  "environment": {
+    "node_version": "v20.19.4",
+    "region": "local"
+  },
+  "checks": {
+    "env_vars": {
+      "status": "PASS",
+      "latency_ms": 0,
+      "message": "All required environment variables are present"
+    },
+    "supabase": {
+      "status": "PASS",
+      "latency_ms": 176,
+      "message": "Connected and verified read access."
+    },
+    "github": {
+      "status": "PASS",
+      "latency_ms": 234,
+      "message": "Rate limit OK (5000 remaining)",
+      "details": {
+        "limit": 5000,
+        "remaining": 5000
+      }
+    },
+    "producthunt": {
+      "status": "PASS",
+      "latency_ms": 261,
+      "message": "Fetched post: Cowork"
+    },
+    "hackernews": {
+      "status": "PASS",
+      "latency_ms": 502,
+      "message": "Fetched top story ID: 46602532"
+    },
+    "googletrends": {
+      "status": "WARN",
+      "latency_ms": 421,
+      "message": "Google Trends Blocked/Failed: Google Trends returned HTML (likely rate limited/blocked)"
+    },
+    "openai": {
+      "status": "PASS",
+      "latency_ms": 2603,
+      "message": "Valid JSON response received"
+    }
+  }
+}

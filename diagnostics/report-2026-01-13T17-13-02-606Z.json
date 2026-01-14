@@ -1,0 +1,55 @@
+{
+  "status": "FAIL",
+  "timestamp": "2026-01-13T17:13:02.606Z",
+  "environment": {
+    "node_version": "v20.19.4",
+    "region": "local"
+  },
+  "checks": {
+    "env_vars": {
+      "status": "FAIL",
+      "latency_ms": 0,
+      "message": "Missing env vars: NEXT_PUBLIC_SUPABASE_URL"
+    },
+    "supabase": {
+      "status": "FAIL",
+      "latency_ms": 105,
+      "message": "Query error: TypeError: fetch failed",
+      "details": {
+        "message": "TypeError: fetch failed",
+        "details": "TypeError: fetch failed\n\nCaused by: Error: getaddrinfo ENOTFOUND placeholder.supabase.co (ENOTFOUND)\nError: getaddrinfo ENOTFOUND placeholder.supabase.co\n    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:120:26)",
+        "hint": "",
+        "code": ""
+      }
+    },
+    "github": {
+      "status": "PASS",
+      "latency_ms": 259,
+      "message": "Rate limit OK (5000 remaining)",
+      "details": {
+        "limit": 5000,
+        "remaining": 5000
+      }
+    },
+    "producthunt": {
+      "status": "PASS",
+      "latency_ms": 433,
+      "message": "Fetched post: Cowork"
+    },
+    "hackernews": {
+      "status": "FAIL",
+      "latency_ms": 327,
+      "message": "Status 400"
+    },
+    "googletrends": {
+      "status": "FAIL",
+      "latency_ms": 431,
+      "message": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+    },
+    "openai": {
+      "status": "PASS",
+      "latency_ms": 3011,
+      "message": "Valid JSON response received"
+    }
+  }
+}
